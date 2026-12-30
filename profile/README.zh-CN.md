@@ -12,9 +12,9 @@
 
 ### PersonOS
 
-多模态长期记忆框架。PersonOS 将视频、图片和对话关联到人物与情景记录，在回答问题时返回支持答案的证据，为机器人、智能眼镜和个人 Agent 等应用提供记忆能力。
+在 Mac 上集中保存和查找笔记、录音、网页剪藏与 AI 对话。
 
-[官方网站](https://personos-ai.com/) · [PyPI](https://pypi.org/project/personos/) · [代码仓库](https://github.com/2049lab/personos)（需要访问权限）
+[代码仓库](https://github.com/2049lab/PersonOS) · [采集器目录](https://github.com/2049lab/personos-hub) · [研究主页](https://personos-ai.com/) · [Python SDK](https://pypi.org/project/personos/)
 
 ## 联系
 

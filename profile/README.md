@@ -12,9 +12,9 @@
 
 ### PersonOS
 
-A framework for multimodal long-term memory. PersonOS connects video, images, and conversations to people and episodic records, and retrieves answers with supporting evidence. It provides a memory layer for applications such as robots, smart glasses, and personal agents.
+Keep notes, recordings, web clips and AI conversations together on your Mac.
 
-[Website](https://personos-ai.com/) · [PyPI](https://pypi.org/project/personos/) · [Repository](https://github.com/2049lab/personos) *(access required)*
+[Repository](https://github.com/2049lab/PersonOS) · [Connector catalog](https://github.com/2049lab/personos-hub) · [Research](https://personos-ai.com/) · [Python SDK](https://pypi.org/project/personos/)
 
 ## Contact
 
